@@ -1,0 +1,60 @@
+body {
+    padding-top: 56px; 
+}
+
+h1 {
+    letter-spacing: 10px;
+    font-size: 4rem;
+}
+
+header {
+   
+    background: linear-gradient(to top, rgba(33, 37, 41, 1) 0%, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0.6) 100%), 
+                url(./media/cinemafiuggi.jpg);
+    
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    
+    aspect-ratio: 4 / 3; 
+    width: 100%;
+}
+ul{
+    color: white;
+    list-style-type: none;
+}
+
+nav{
+    z-index: 999;
+}
+
+.footer-custom{
+    height: 300px;
+    
+}
+
+.carousel{
+    width: 40%;
+}
+.accordion{
+    width: 40%;
+}
+
+.accordion-button{
+    background-color: blueviolet;
+}
+
+@media screen and (max-width:670px) {
+    h1{
+        font-size: 2rem;
+    }
+
+.list-footer{
+    justify-content: start !important;
+}
+
+.carousel, .accordion{width: 80%;
+
+}
+}
